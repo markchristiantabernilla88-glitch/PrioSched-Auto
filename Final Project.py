@@ -1,9 +1,6 @@
 """
 PT 101 - Platform Technologies | Final Project - Topic 1
 CPU Scheduling Simulator: FCFS, non-preemptive SJF, preemptive SRTF, Priority
-
-Run:  python cpu_scheduler.py        (Python 3.8+, standard library only)
-
 Formulas
     CT  = completion time
     TAT = CT - AT
@@ -15,10 +12,6 @@ Priority convention: a SMALLER number means a HIGHER priority.
 import csv
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
-
-# ----------------------------------------------------------------------------
-# SCHEDULING ENGINE (no GUI code, so it can be tested on its own)
-# ----------------------------------------------------------------------------
 
 ALGORITHMS = {
     "FCFS": "First-Come, First-Served (non-preemptive)",
@@ -91,7 +84,7 @@ def simulate(procs, algo, priority_preemptive=False, tie="Arrival Time"):
         if not ready:
             chosen = None
         elif current is not None and rem[current] > 0 and not preemptive:
-            chosen = current                      # non-preemptive: keep running
+            chosen = current  # non-preemptive: keep running
         else:
             best = min(ready, key=key)
             cur = by_id.get(current) if current else None
@@ -161,11 +154,6 @@ def comparison_text(all_results):
                  "Priority favors important processes, but low-priority ones may starve.")
     return "\n".join(lines)
 
-
-# ----------------------------------------------------------------------------
-# GUI  (dark, card-style layout)
-# ----------------------------------------------------------------------------
-
 F = "Segoe UI"
 BG, CARD, CARD_ALT = "#0a0a0a", "#141414", "#1b1b1b"
 ROW_A, ROW_B = "#0b0b0b", "#1c1c1c"
@@ -212,7 +200,7 @@ class App(tk.Tk):
         self._results_section()
         self.load_sample()
 
-    # ------------------------------------------------------------ styling / helpers
+    #  styling / helpers
     def _style(self):
         s = ttk.Style(self)
         s.theme_use("clam")
@@ -273,7 +261,7 @@ class App(tk.Tk):
             direction = -1 if e.delta > 0 else 1
         self.canvas.yview_scroll(direction * 3, "units")
 
-    # ------------------------------------------------------------ process management
+    #  process management
     def _process_section(self):
         sec = tk.Frame(self.page, bg=BG)
         sec.pack(fill="x", padx=24, pady=(20, 0))
@@ -287,7 +275,7 @@ class App(tk.Tk):
         hdr.pack(fill="x")
         left = tk.Frame(hdr, bg=BG)
         left.pack(side="left")
-        tk.Label(left, text="Process Management", font=(F, 13, "bold"), bg=BG, fg=FG).pack(anchor="w")
+        tk.Label(left, text="PrioSched Auto", font=(F, 13, "bold"), bg=BG, fg=FG).pack(anchor="w")
         tk.Label(left, text="Add, edit, or remove processes from the scheduling queue",
                  font=(F, 9), bg=BG, fg=MUTED).pack(anchor="w")
         btns = tk.Frame(hdr, bg=BG)
@@ -453,7 +441,7 @@ class App(tk.Tk):
         self._end_edit()
         self.status.set(f"Imported {len(self.procs)} processes from {path}")
 
-    # ------------------------------------------------------------ simulation settings
+    #  simulation settings
     def _settings_section(self):
         sec = tk.Frame(self.page, bg=BG)
         sec.pack(fill="x", padx=24, pady=(22, 0))
@@ -480,7 +468,7 @@ class App(tk.Tk):
         tk.Label(card, text="Lower priority number = higher priority", font=(F, 8), bg=CARD,
                  fg=MUTED).pack(anchor="w", padx=16, pady=(0, 12))
 
-    # ------------------------------------------------------------ results
+    #  results
     def _results_section(self):
         sec = tk.Frame(self.page, bg=BG)
         sec.pack(fill="x", padx=24, pady=(22, 24))
