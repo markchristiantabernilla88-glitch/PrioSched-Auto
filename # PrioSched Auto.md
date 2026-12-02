@@ -33,11 +33,8 @@ PrioSched Auto computes everything from the user's input, with no hard-coded res
 ```
 PrioSched Auto/
 ├── cpu_scheduler.py        # Scheduling engine (simulate) + Tkinter GUI
-├── test_cpu_scheduler.py   # 8 test cases (expected vs. actual)
 └── README.md               # This file
 ```
-
-The scheduling engine has no GUI code, so it can be tested without opening a window.
 
 ## Getting Started
 
@@ -171,17 +168,16 @@ Expected values were computed by hand before running the program.
 
 ## Team and Contributions
 
-Group: *(group name)*
+Group: *(Sugalero Scholars)*
 
 | # | Member | Role |
 |---|---|---|
-| 1 | *(Surname, First name, M.I.)* | Group Leader / *(role)* |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-
+| 1 | *(Cabral, Vince Rovick E.)* |  *(Frontend)* |
+| 2 | *(Llamando, Godwin R.)* |  *(Frontend)* |
+| 3 | *(Rosales, Aljun A.)* |  *(Backend)* |
+| 4 |*(Tabernilla, Mark Christian D.)* |  *(Project Manager/Fullstack Developer)* |
 Course: PT 101 – Platform Technologies
-Instructor: *(instructor's name)*
+Instructor: *(Joseph Cortez)*
 
 The full contribution record is in the instructor-provided Google Spreadsheet.
 
@@ -189,8 +185,3 @@ The full contribution record is in the instructor-provided Google Spreadsheet.
 
 - Silberschatz, Galvin, Gagne, *Operating System Concepts* (CPU scheduling chapter)
 - Python `tkinter` documentation: https://docs.python.org/3/library/tkinter.html
-
-**Tools and assistance used:** *(edit to match what your group actually did)*
-
-- Claude AI (Anthropic): helped write and restyle the code and the documentation.
-- Python and Tkinter: programming language and GUI library.
