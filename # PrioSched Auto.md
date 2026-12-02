@@ -168,16 +168,16 @@ Expected values were computed by hand before running the program.
 
 ## Team and Contributions
 
-Group: *(Sugalero Scholars)*
+Group: *Sugalero Scholars*
 
 | # | Member | Role |
 |---|---|---|
-| 1 | *(Cabral, Vince Rovick E.)* |  *(Frontend)* |
-| 2 | *(Llamando, Godwin R.)* |  *(Frontend)* |
-| 3 | *(Rosales, Aljun A.)* |  *(Backend)* |
-| 4 |*(Tabernilla, Mark Christian D.)* |  *(Project Manager/Fullstack Developer)* |
+| 1 | *Cabral, Vince Rovick E.* |  *Frontend* |
+| 2 | *Llamando, Godwin R.* |  *Frontend* |
+| 3 | *Rosales, Aljun A.* |  *Backend* |
+| 4 |*Tabernilla, Mark Christian D.* |  *Project Manager/Fullstack Developer* |
 Course: PT 101 – Platform Technologies
-Instructor: *(Joseph Cortez)*
+Instructor: *Joseph Cortez*
 
 The full contribution record is in the instructor-provided Google Spreadsheet.
 
